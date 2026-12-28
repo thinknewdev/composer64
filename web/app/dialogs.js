@@ -34,15 +34,19 @@ export function songsDialog(startTab = 'mine') {
       if (await confirmBox('Go back to an earlier version?', `Your song goes back to how it was on ${when(sel.time)}. The way it is now is kept in the version list, so nothing is lost.`, 'Go back', 'Cancel')) { d.close(); await FI.restoreVersion(sel.id); toast('Restored the earlier version.'); }
     }
   };
+  let asked = 0;
   const fill = async () => {
+    const mine = ++asked, t = tab; let note = '';      // a slow answer for a tab you have already left is dropped
     list.replaceChildren(el('div', { class: 'item dim', text: 'Loading...' })); sel = null;
     tabs.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.t === tab));
     let items = [];
     try {
-      if (tab === 'mine') { items = (await FI.listSongs()).map(s => ({ ...s, label: s.name, sub: `${s.bars || '?'} bars, ${s.modified ? when(s.modified) : ''}${s.locked ? ', open in another window' : ''}` })); info.textContent = 'Your songs are saved in ' + (tilde(FI.F.info.songsDir || '') || 'the Composer 64 folder') + '. They save themselves as you work.'; }
-      else if (tab === 'game') { items = (await FI.listGameSongs()).map(s => ({ ...s, label: s.title, sub: s.game })); info.textContent = items.some(i => i.example) ? 'Example songs to play, take apart and change. Opening one makes your own copy.' : `These are the ${items.length} songs from our games. Opening one makes your own copy, so the original is never changed.`; }
-      else { items = (await FI.listVersions(FI.F.name)).map(v => ({ ...v, label: when(v.time), sub: `${bytes(v.size)}${v.bars ? ', ' + v.bars + ' bars' : ''}` })); info.textContent = 'Earlier versions of "' + FI.F.name + '". Each time you save, open or leave a song for a while, a version is kept. The newest 10 stay.'; }
-    } catch (e) { list.replaceChildren(el('div', { class: 'item', text: 'Could not load the list: ' + e.message })); return; }
+      if (t === 'mine') { items = (await FI.listSongs()).map(s => ({ ...s, label: s.name, sub: `${s.bars || '?'} bars, ${s.modified ? when(s.modified) : ''}${s.locked ? ', open in another window' : ''}` })); note = 'Your songs are saved in ' + (tilde(FI.F.info.songsDir || '') || 'the Composer 64 folder') + '. They save themselves as you work.'; }
+      else if (t === 'game') { items = (await FI.listGameSongs()).map(s => ({ ...s, label: s.title, sub: s.game })); note = items.some(i => i.example) ? 'Example songs to play, take apart and change. Opening one makes your own copy.' : `These are the ${items.length} songs from our games. Opening one makes your own copy, so the original is never changed.`; }
+      else { items = (await FI.listVersions(FI.F.name)).map(v => ({ ...v, label: when(v.time), sub: `${bytes(v.size)}${v.bars ? ', ' + v.bars + ' bars' : ''}` })); note = 'Earlier versions of "' + FI.F.name + '". Each time you save, open or leave a song for a while, a version is kept. The newest 10 stay.'; }
+    } catch (e) { if (mine === asked) list.replaceChildren(el('div', { class: 'item', text: 'Could not load the list: ' + e.message })); return; }
+    if (mine !== asked) return;
+    info.textContent = note;
     list.replaceChildren();
     if (!items.length) list.append(el('div', { class: 'item dim', text: tab === 'versions' ? 'No earlier versions yet. They appear as you work.' : 'Nothing here yet.' }));
     let lastGame = null;

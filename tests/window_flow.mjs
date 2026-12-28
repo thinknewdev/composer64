@@ -101,6 +101,11 @@ try {
   await page.click('#songList .item[data-name="Flow Test"]'); await page.click('#songOpen'); await page.waitForFunction(() => window.__c64.FI.F.name === 'Flow Test', null, { timeout: 5000 });
   check('opening one of my songs works', true);
 
+  // a slow answer for a tab you already left must not replace the list you are looking at
+  await page.route('**/api/songs', async r => { await sleep(700); await r.continue().catch(() => {}); });
+  await page.click('#btnSongs'); await page.click('.dtabs [data-t="game"]'); await sleep(1300);
+  check('switching tabs quickly shows the right list', (await page.locator('#songList .item[data-name^="examples/"]').count()) === 4);
+  await page.unroute('**/api/songs'); await page.keyboard.press('Escape'); await sleep(200);
   console.log('every example song opens and plays');
   const all = await page.evaluate(async () => {
     const { FI, E, S, engine, M } = window.__c64; const list = await (await fetch('/api/gamesongs', { headers: { 'X-Token': document.querySelector('meta[name=c64-token]').content } })).json();

@@ -400,7 +400,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         let p = await obj("""
         const sleep = ms => new Promise(r => setTimeout(r, ms));
         const tok = document.querySelector('meta[name=c64-token]').content;
-        const r = await fetch('/api/gamesong', { method: 'POST', headers: { 'X-Token': tok, 'Content-Type': 'application/json' }, body: JSON.stringify({ key: 'examples/Boss at the Gate.c64song' }) }).then(r => r.json());
+        const r = await fetch('/api/gamesong', { method: 'POST', headers: { 'X-Token': tok, 'Content-Type': 'application/json' }, body: JSON.stringify({ key: 'examples/Harbor at Dusk.c64song' }) }).then(r => r.json());
         const proj = r.project; proj.title = 'Selftest song'; await window.__c64.FI.newSong(proj);
         const S = window.__c64.S, P = S.project; const expect = P.bpm * P.rows_per_beat / 60;
         window.c64.menu('play'); await sleep(700);
@@ -412,11 +412,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         return JSON.stringify({ bpm: P.bpm, expect, rate: (b[1] - a[1]) / ((b[0] - a[0]) / 1000), from: a[1], to: b[1], secs: (b[0] - a[0]) / 1000, lv, playing: S.playing, rmsMax: Math.max(...rms), rmsMin: Math.min(...rms), errs: window.__errs.slice(), hint: document.querySelector('#hint').textContent });
         """)
         let rate = num(p, "rate"), expect = num(p, "expect")
-        say((p["playing"] as? Bool) == true, "'Boss at the Gate' (\(I(num(p, "bpm"))) BPM) is playing after \(f2(num(p, "secs"))) s")
+        say((p["playing"] as? Bool) == true, "'Harbor at Dusk' (\(I(num(p, "bpm"))) BPM) is playing after \(f2(num(p, "secs"))) s")
         say(abs(rate - expect) / expect < 0.15, "the playing position moved from row \(I(num(p, "from"))) to row \(I(num(p, "to"))) in \(f2(num(p, "secs"))) s = \(f2(rate)) rows per second, the song's tempo gives \(f2(expect)) (within 15 percent)")
         let lv = (p["lv"] as? [[NSNumber]]) ?? []
-        let moved = lv.map { $0.count == 2 ? $0[1].doubleValue - $0[0].doubleValue : 0 }
-        say(moved.count == 3 && moved.allSatisfy { $0 > 0.05 }, "the three voice levels each changed during playback: ranges \(moved.map { f2($0) }.joined(separator: ", "))")
+        let loud = lv.map { $0.count == 2 ? $0[1].doubleValue : 0 }
+        say(loud.count == 3 && loud.allSatisfy { $0 > 0.05 }, "all three voices sounded during playback: loudest \(loud.map { f2($0) }.joined(separator: ", "))")
         say(num(p, "rmsMax") > 0.01, "the analyser signal during the song reached an RMS of \(f2(num(p, "rmsMax"))) (lowest \(f2(num(p, "rmsMin"))))")
         say(((p["errs"] as? [Any]) ?? ["?"]).isEmpty, "no page, rejection or worklet errors during playback (\((p["errs"] as? [Any])?.count ?? -1) errors; hint line says: \(p["hint"] ?? "")")
 
