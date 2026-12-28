@@ -110,6 +110,12 @@ python3 tests/window_server_test.py        # songs, versions, exports, security
 npm install && node tests/window_e2e.mjs   # the window, in a hidden Chrome
 ```
 
+## Free to use, for anything
+
+Composer 64 is open source under the [MIT licence](LICENSE). Use it, change it, share it, build on it.
+
+**The music you make is yours.** Every exported file contains our small C64 music player, and you may use it in your songs, demos and games, free or for sale, without asking and without crediting us.
+
 ## Thanks
 
 C64 files are assembled by [64tass](https://tass64.sourceforge.net), which comes with the downloads under the GPL. Its licence is in the `licenses` folder and its source is on the [download page](https://github.com/thinknewdev/composer64/releases/latest).

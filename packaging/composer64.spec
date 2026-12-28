@@ -1,7 +1,7 @@
 # PyInstaller recipe: one folder with the helper, the window files, the exporter and 64tass.
 import os, sys
 R = os.path.dirname(SPECPATH)
-data = [(os.path.join(R, 'web'), 'web'), (os.path.join(R, 'docs', 'HELP.md'), 'docs'), (os.path.join(R, 'packaging', 'licenses'), 'licenses')]
+data = [(os.path.join(R, 'web'), 'web'), (os.path.join(R, 'docs', 'HELP.md'), 'docs'), (os.path.join(R, 'LICENSE'), '.'), (os.path.join(R, 'packaging', 'licenses'), 'licenses')]
 data += [(os.path.join(R, 'c64', f), 'c64') for f in ('export.py', 'music.asm', 'show.asm')]
 data += [(os.path.join(R, 'c64', 'sidmus', f), 'c64/sidmus') for f in ('__init__.py', 'events.py', 'arrange.py')]
 data += [(os.path.join(R, 'examples', f), 'examples') for f in os.listdir(os.path.join(R, 'examples')) if f.endswith('.c64song')]
