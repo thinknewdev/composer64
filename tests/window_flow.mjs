@@ -146,11 +146,13 @@ try {
 
   console.log('export');
   await page.click('#btnSongs'); await page.click('.dtabs [data-t="mine"]'); await sleep(300); await page.click('#songList .item[data-name="Flow Test"]'); await page.click('#songOpen'); await page.waitForFunction(() => window.__c64.FI.F.name === 'Flow Test', null, { timeout: 5000 });
-  await page.click('#btnExport'); await sleep(200); await shot('dlg-export');
+  await page.click('#btnExport'); await page.waitForSelector('#exGo'); await sleep(200); await shot('dlg-export');
+  const mp3 = await page.isEnabled('.dlg input[value="mp3"]'), hasFfmpeg = await page.evaluate(() => fetch('/api/info', { headers: { 'X-Token': document.querySelector('meta[name=c64-token]').content } }).then(r => r.json()).then(i => i.mp3));
+  check('.mp3 is offered only when ffmpeg is there, and otherwise .wav is ticked', mp3 === hasFfmpeg && (await page.isChecked('.dlg input[value="wav"]')) === !hasFfmpeg, `mp3 ${mp3} ffmpeg ${hasFfmpeg}`);
   for (const k of ['asm', 'bin', 'wav']) await page.check(`.dlg input[value="${k}"]`);
-  await page.click('#exGo'); await page.waitForSelector('#exResult .okmsg b', { timeout: 60000 }); await shot('dlg-export-done');
+  await page.click('#exGo'); await page.waitForSelector('#exResult .okmsg b, #exResult .err', { timeout: 60000 }); await shot('dlg-export-done');
   const ex = path.join(dir, 'Songs', 'Exports', 'Flow Test'); const files = fs.existsSync(ex) ? fs.readdirSync(ex) : [];
-  check('export wrote .sid .prg .asm .bin .wav .mp3', ['sid', 'prg', 'asm', 'bin', 'wav', 'mp3'].every(e => files.some(f => f.endsWith('.' + e))), files.join(','));
+  check('export wrote every kind that was ticked', ['sid', 'prg', 'asm', 'bin', 'wav', ...(hasFfmpeg ? ['mp3'] : [])].every(e => files.some(f => f.endsWith('.' + e))), files.join(','));
   if (files.find(f => f.endsWith('.sid'))) check('the .sid is a PSID file', fs.readFileSync(path.join(ex, files.find(f => f.endsWith('.sid')))).slice(0, 4).toString() === 'PSID');
   if (files.find(f => f.endsWith('.wav'))) check('the .wav has audio in it', fs.statSync(path.join(ex, files.find(f => f.endsWith('.wav')))).size > 100000, '' + fs.statSync(path.join(ex, files.find(f => f.endsWith('.wav')))).size);
   await page.keyboard.press('Escape');

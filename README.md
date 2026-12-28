@@ -75,15 +75,15 @@ The [help page](docs/HELP.md) has every key and button on one page. It is also i
 
 ## Does it really sound like a C64?
 
-The notes are not an imitation of the C64 player. They are the same player. The window runs an exact copy of the 6502 code that goes into your exported file, and a test proves it: both play every example song from start to end, twice, on PAL and NTSC, and every value sent to the SID chip is compared.
+Your exported file carries a player written in 6502 code. The window runs the same player, rewritten in JavaScript, and a test proves the two match: both play every example song from start to end, twice, on PAL and NTSC, and every value sent to the SID chip is compared.
 
 **692,596 writes to the chip compared. 0 different.**
 
 The chip itself is simulated, so the very last bit of character still belongs to the real thing. No two real SID chips sound quite the same either.
 
-## Your songs stay yours
+## Everything stays on your computer
 
-Everything runs on your own computer. There is no account and nothing is uploaded. Songs are plain files in `Music/Composer 64`.
+There is no account and nothing is uploaded. Songs are plain files in `Music/Composer 64`.
 
 ## Run it from the source
 

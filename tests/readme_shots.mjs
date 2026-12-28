@@ -1,4 +1,4 @@
-// Takes the pictures used in README.md, with the example songs, into docs/media/.   node tests/readme_shots.mjs
+// (chords and sound are then cropped to the side panel.) Takes the pictures used in README.md, with the example songs, into docs/media/.   node tests/readme_shots.mjs
 import path from 'node:path';
 import { startServer, launch, open, sleep, ROOT } from './window_lib.mjs';
 const out = path.join(ROOT, 'docs', 'media');

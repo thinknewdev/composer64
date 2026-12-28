@@ -94,14 +94,15 @@ export function warningsDialog(items, goto) {
 }
 
 // ---------------- Export
-export function exportDialog() {
+export async function exportDialog() {
+  const canMp3 = await api.get('/api/info').then(i => i.mp3 !== false, () => true);       // asked each time: ffmpeg may have been installed since
   const P = S.project;
   const errs = E.limits(P).filter(w => w.level === 'error');
   const name = el('input', { type: 'text', value: FI.F.name || P.title, id: 'exName', spellcheck: 'false', 'aria-label': 'File name' });
   const kinds = [['sid', '.sid', 'Plays in SID players and on a C64 with a SID player, and in tools like VICE', true], ['prg', '.prg', 'A C64 program: it shows the song title and plays it. Type LOAD and RUN.', true],
     ['asm', '.asm', 'Source code of the music data, to put into your own C64 game', false], ['bin', '.bin', 'The raw music player and data, for a game', false],
-    ['mp3', '.mp3', 'Normal audio, as the C64 would sound', true], ['wav', '.wav', 'Normal audio, full quality', false]];
-  const checks = kinds.map(([k, ext, tip, on_]) => el('label', { title: tip }, el('input', { type: 'checkbox', value: k, checked: on_ }), el('b', { text: ext }), el('span', { class: 'dim', text: '  ' + tip })));
+    ['mp3', '.mp3', canMp3 ? 'Normal audio, as the C64 would sound' : 'Needs the free program ffmpeg, which is not on this computer. Use .wav instead.', canMp3], ['wav', '.wav', 'Normal audio, full quality', !canMp3]];
+  const checks = kinds.map(([k, ext, tip, on_]) => el('label', { title: tip }, el('input', { type: 'checkbox', value: k, checked: on_, disabled: k === 'mp3' && !canMp3 }), el('b', { text: ext }), el('span', { class: 'dim', text: '  ' + tip })));
   const region = el('select', { 'aria-label': 'TV system' }, [['pal', 'PAL (Europe)'], ['ntsc', 'NTSC (USA)']].map(([v, n]) => el('option', { value: v, text: n, selected: P.region === v })));
   const chip = el('select', { 'aria-label': 'Chip' }, [['6581', 'Warm (6581)'], ['8580', 'Clear (8580)']].map(([v, n]) => el('option', { value: v, text: n, selected: P.chip === v })));
   const loops = el('input', { type: 'number', min: 1, max: 8, value: 2, style: 'width:70px', 'aria-label': 'Times through' });

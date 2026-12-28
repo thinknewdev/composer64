@@ -345,6 +345,7 @@ def system_env():
 
 
 def find_ffmpeg():
+    if os.environ.get('COMPOSER64_NO_FFMPEG'): return None      # for the tests
     return next((p for p in [shutil.which('ffmpeg'), '/opt/homebrew/bin/ffmpeg', '/usr/local/bin/ffmpeg'] if p and os.path.exists(p)), None)
 
 
@@ -529,7 +530,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
             finally:
                 with st.lock: WATCH['open'] -= 1; WATCH['last'] = time.time()
         if P == 'info':
-            return self.send_json({'version': 1, 'examples': not os.path.isdir(GAME_MUSIC), 'songsDir': st.songs, 'exportsDir': st.exports, 'dataDir': st.data, 'pid': os.getpid(),
+            return self.send_json({'version': 1, 'mp3': bool(find_ffmpeg()), 'examples': not os.path.isdir(GAME_MUSIC), 'songsDir': st.songs, 'exportsDir': st.exports, 'dataDir': st.data, 'pid': os.getpid(),
                                    'exporter': os.path.exists(os.path.join(exporter_dir(), 'export.py'))})
         if P == 'prefs':
             f = os.path.join(st.data, 'prefs.json')
