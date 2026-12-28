@@ -1,0 +1,1 @@
+{ "name": "composer64", "version": "1.0.0", "private": true, "description": "Write Commodore 64 music on your computer", "devDependencies": { "playwright": "1.49.1" } }

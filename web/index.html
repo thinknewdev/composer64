@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Composer 64</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="c64-token" content="__TOKEN__">
+<meta name="c64-watch" content="__WATCH__">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <canvas id="logo" width="280" height="68" title="Composer 64"></canvas>
+    <div class="song-name">
+      <input id="songTitle" type="text" spellcheck="false" aria-label="Song name" title="The name of your song. It is also the file name.">
+      <span id="saveState" class="dim">Not saved yet</span>
+    </div>
+    <div class="group" role="group" aria-label="Playback">
+      <button id="btnStart" class="btn icon" title="Back to start (Home)" aria-label="Back to start"><svg viewBox="0 0 16 16"><path d="M3 2h2v12H3zM14 2v12L6 8z"/></svg></button>
+      <button id="btnPlay" class="btn primary" title="Play or stop (Space)"><svg viewBox="0 0 16 16" id="playIcon"><path d="M3 1.5v13L14 8z"/></svg><span id="playLabel">Play</span></button>
+      <button id="btnRec" class="btn" title="Record from a keyboard: one bar of clicks, then play. Needs the computer keyboard piano or a MIDI keyboard."><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/></svg><span>Record</span></button>
+      <button id="btnLoop" class="btn toggle" title="Loop: repeat the selected bars, or the whole song if none are selected (L)" aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M3 6a4 4 0 0 1 4-4h4V0l4 3-4 3V4H7a2 2 0 0 0-2 2v1H3zM13 10a4 4 0 0 1-4 4H5v2l-4-3 4-3v2h4a2 2 0 0 0 2-2V9h2z"/></svg><span>Loop</span></button>
+    </div>
+    <div id="timeRead" class="time" title="Where the song is playing: bar and beat"><b>Bar 1</b> <span>Beat 1</span></div>
+    <label class="tempo" title="Tempo: how fast the song plays, in beats per minute">BPM
+      <button id="tempoDown" class="btn small" aria-label="Slower">-</button>
+      <input id="tempo" type="number" min="40" max="300" step="1">
+      <button id="tempoUp" class="btn small" aria-label="Faster">+</button>
+    </label>
+    <div class="group">
+      <button id="btnUndo" class="btn icon" aria-label="Undo" title="Undo (Cmd+Z)"><svg viewBox="0 0 16 16"><path d="M6 3 1 7l5 4V8c4 0 6 1 8 5 0-5-3-8-8-8z"/></svg></button>
+      <button id="btnRedo" class="btn icon" aria-label="Redo" title="Redo (Shift+Cmd+Z)"><svg viewBox="0 0 16 16"><path d="m10 3 5 4-5 4V8C6 8 4 9 2 13c0-5 3-8 8-8z"/></svg></button>
+    </div>
+    <div class="spacer"></div>
+    <button id="btnSongs" class="btn" title="Open, start a new song, import MIDI, earlier versions">Songs</button>
+    <button id="btnC64" class="btn" title="Send this song to your Commodore 64 and play it there">Play on my C64</button>
+    <button id="btnExport" class="btn primary" title="Save the song as a .sid, .prg, .mp3 or .wav file, or for a game">Export</button>
+    <button id="btnHelp" class="btn icon" title="Help and shortcuts" aria-label="Help">?</button>
+  </header>
+
+  <div id="toolbar">
+    <div class="group" role="group" aria-label="Tool">
+            <button id="toolPencil" class="btn toggle on" aria-pressed="true" title="Pencil: click to add a note, drag to make it longer (P)">Pencil</button>
+      <button id="toolSelect" class="btn toggle" aria-pressed="false" title="Select: drag a box around notes to pick them (S)">Select</button>
+    </div>
+    <div class="group" role="group" aria-label="Grid">
+      <span class="lbl">Snap</span>
+      <button class="btn toggle snap" data-snap="1" title="Snap to sixteenth notes: the finest steps">1/16</button>
+      <button class="btn toggle snap on" data-snap="2" title="Snap to eighth notes">1/8</button>
+      <button class="btn toggle snap" data-snap="4" title="Snap to quarter notes (one beat)">1/4</button>
+    </div>
+    <div class="group" role="group" aria-label="Key">
+      <span class="lbl" title="Keep me in key: new and moved notes jump to the nearest note of the key you choose">In key</span>
+      <select id="keyRoot" title="The note your song is built on" aria-label="Key note"></select>
+      <select id="keyScale" title="Which notes are allowed. New and moved notes jump to the nearest allowed note." aria-label="Scale">
+        <option value="off">Off</option><option value="major">Major</option><option value="minor">Minor</option>
+        <option value="pentatonic">Pentatonic</option><option value="blues">Blues</option></select>
+    </div>
+    <div class="group" role="group" aria-label="Zoom">
+            <span class="lbl">Zoom</span>
+      <button id="zoomOut" class="btn small" title="Zoom out (Cmd+minus)" aria-label="Zoom out">-</button>
+      <button id="zoomIn" class="btn small" title="Zoom in (Cmd+plus)" aria-label="Zoom in">+</button>
+      <button id="btnFollow" class="btn toggle on" aria-pressed="true" title="The grid scrolls along while the song plays">Follow</button>
+    </div>
+    <div class="group" role="group" aria-label="Show">
+      <button id="btnKbd" class="btn toggle on" aria-pressed="true" title="Show or hide the piano keyboard at the bottom">Piano</button>
+      <button id="btnDrumLane" class="btn toggle on" aria-pressed="true" title="Show or hide the drum rows under the note grid. Hide them to give the notes more room.">Drum rows</button>
+    </div>
+    <div class="spacer"></div>
+    <div class="group" role="group" aria-label="Sound chip">
+      <span class="lbl">Chip</span>
+      <button id="chip6581" class="btn toggle on" aria-pressed="true" title="6581: the original C64 chip. Warmer, grittier filter.">Warm <small>6581</small></button>
+      <button id="chip8580" class="btn toggle" aria-pressed="false" title="8580: the later chip. Cleaner filter.">Clear <small>8580</small></button>
+    </div>
+    <label class="group vol" title="How loud it is here. This does not change the exported song.">Volume <input id="vol" type="range" min="0" max="1" step="0.01" value="0.8"></label>
+  </div>
+
+  <main id="main">
+    <section id="center">
+      <div id="stripBox">
+        <div id="stripHead">
+          <b>Song</b>
+          <span id="barCount" class="dim"></span>
+          <button id="barAdd" class="btn small" title="Add one empty bar at the end">Add bar</button>
+          <span class="sep"></span>
+          <span id="barSelText" class="dim">Drag across the bars below to select some.</span>
+          <span class="spacer"></span>
+          <button id="barCopy" class="btn small" title="Copy the selected bars (Cmd+C when the bars are selected)">Copy</button>
+          <button id="barPaste" class="btn small" title="Paste the copied bars at the first selected bar, or at the marker">Paste</button>
+          <button id="barRepeat" class="btn small" title="Repeat the selected bars right after themselves">Repeat</button>
+          <button id="barInsert" class="btn small" title="Insert empty bars before the selected bars">Insert</button>
+          <button id="barDelete" class="btn small" title="Remove the selected bars and close the gap">Delete</button>
+        </div>
+        <div id="stripBody">
+          <div id="stripLabels"></div>
+          <div id="stripWrap"></div>
+        </div>
+      </div>
+      <div id="gridBox"><div id="grid"></div></div>
+    </section>
+    <aside id="side">
+      <div id="sideTabs" role="tablist">
+        <button class="tab on" data-panel="sound" role="tab">Sound</button>
+        <button class="tab" data-panel="chords" role="tab">Chords</button>
+        <button class="tab" data-panel="song" role="tab">Song</button>
+      </div>
+      <div id="sidePanel"></div>
+    </aside>
+  </main>
+
+  <section id="dock">
+    <div id="dockBar">
+      <span class="lbl">Playing on</span>
+      <div id="dockTracks" role="group" aria-label="Track to play on">
+        <button class="dtrack" data-t="0" title="Play and record on track 1 (key 1)"></button>
+        <button class="dtrack" data-t="1" title="Play and record on track 2 (key 2)"></button>
+        <button class="dtrack" data-t="2" title="Play and record on track 3 (key 3)"></button>
+      </div>
+      <button id="dockSound" class="btn" title="The sound you are playing. Click to choose another."><span class="dim">Sound</span> <b id="dockSoundName"></b></button>
+      <span class="sep"></span>
+      <span class="lbl">Octave</span>
+      <button id="octDown" class="btn small" title="Lower octave (Z)" aria-label="Lower octave">-</button>
+      <span id="octRead" class="oct" title="The octave the Mac letter keys play">4</span>
+      <button id="octUp" class="btn small" title="Higher octave (X)" aria-label="Higher octave">+</button>
+      <button id="btnSustain" class="btn toggle small" aria-pressed="false" title="Hold: notes keep sounding after you let go, until you play the next note">Hold notes</button>
+      <button id="btnKeys" class="btn toggle small" aria-pressed="false" title="Play with the Mac letter keys: A W S E D F T G Y H U J K. V B N play kick, snare and hi-hat. Esc turns it off.">Mac keys</button>
+      <span id="midiRead" class="dim" title="MIDI keyboards plugged in"></span>
+      <span class="spacer"></span>
+      <button id="dockRec" class="btn rec" title="Record what you play. You get one bar of clicks first. Your notes snap to the grid."><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/></svg><span>Record</span></button>
+      <button id="dockHide" class="btn small" title="Hide the keyboard (bring it back with the Piano button)">Hide keyboard</button>
+    </div>
+    <div id="dockBody">
+      <div id="kbWrap"><canvas id="kbCanvas" aria-label="Piano keyboard. Click or hold keys to play." title="Click a key to play it. Hold it to keep it sounding. Drag across keys to slide from note to note."></canvas></div>
+      <div id="pads" role="group" aria-label="Drum pads">
+        <button class="pad" data-kind="kick" title="Kick drum (V)"><b>Kick</b><small>V</small></button>
+        <button class="pad" data-kind="snare" title="Snare drum (B)"><b>Snare</b><small>B</small></button>
+        <button class="pad" data-kind="hat" title="Hi-hat (N)"><b>Hi-hat</b><small>N</small></button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="status">
+    <span id="hint">Click in the grid to add a note. Press Space to hear your song.</span>
+    <div id="toasts" aria-live="polite"></div>
+    <button id="btnWarn" class="link" title="Things that may not play as you expect on a real C64" hidden></button>
+    <span id="meters" aria-label="Voice meters"><i></i><i></i><i></i></span>
+  </footer>
+</div>
+<div id="modal-root"></div>
+<div id="tour" hidden></div>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>

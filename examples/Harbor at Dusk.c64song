@@ -1,0 +1,2952 @@
+{
+ "format": "tng-composer64/1",
+ "title": "Harbor at Dusk",
+ "author": "Think New Games",
+ "bpm": 96,
+ "rows_per_beat": 4,
+ "beats_per_bar": 3,
+ "bars": 32,
+ "chip": "6581",
+ "region": "ntsc",
+ "tracks": [
+  {
+   "name": "Bass",
+   "notes": [
+    {
+     "row": 0,
+     "len": 11,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 12,
+     "len": 11,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 24,
+     "len": 11,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 36,
+     "len": 11,
+     "note": 36,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 48,
+     "len": 11,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 60,
+     "len": 11,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 72,
+     "len": 11,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 84,
+     "len": 11,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 96,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 100,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 104,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 108,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 112,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 116,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 120,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 124,
+     "len": 3,
+     "note": 47,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 128,
+     "len": 3,
+     "note": 47,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 132,
+     "len": 3,
+     "note": 36,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 136,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 140,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 144,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 148,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 152,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 156,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 160,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 164,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 168,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 172,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 176,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 180,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 184,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 188,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 192,
+     "len": 3,
+     "note": 36,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 196,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 200,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 204,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 208,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 212,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 216,
+     "len": 3,
+     "note": 47,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 220,
+     "len": 3,
+     "note": 42,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 224,
+     "len": 3,
+     "note": 42,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 228,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 232,
+     "len": 3,
+     "note": 47,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 236,
+     "len": 3,
+     "note": 47,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 240,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 244,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 248,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 252,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 256,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 260,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 264,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 268,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 272,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 276,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 280,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 284,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 288,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 292,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 296,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 300,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 304,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 308,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 312,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 316,
+     "len": 3,
+     "note": 47,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 320,
+     "len": 3,
+     "note": 47,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 324,
+     "len": 3,
+     "note": 36,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 328,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 332,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 336,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 340,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 344,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 348,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 352,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 356,
+     "len": 3,
+     "note": 40,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 360,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 364,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 368,
+     "len": 3,
+     "note": 45,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 372,
+     "len": 3,
+     "note": 43,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 376,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    },
+    {
+     "row": 380,
+     "len": 3,
+     "note": 38,
+     "inst": "bass_sub",
+     "chord": null
+    }
+   ],
+   "inst": "bass_sub",
+   "chord": null
+  },
+  {
+   "name": "Chimes",
+   "notes": [
+    {
+     "row": 0,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 2,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 4,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 6,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 8,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 10,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 12,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 14,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 16,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 18,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 20,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 22,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 24,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 26,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 28,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 30,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 32,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 34,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 36,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 38,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 40,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 42,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 44,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 46,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 48,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 50,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 52,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 54,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 56,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 58,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 60,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 62,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 64,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 66,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 68,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 70,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 72,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 74,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 76,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 78,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 80,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 82,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 84,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 86,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 88,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 90,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 92,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 94,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 96,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 98,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 100,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 102,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 104,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 106,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 108,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 110,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 112,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 114,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 116,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 118,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 120,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 122,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 124,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 126,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 128,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 130,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 132,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 134,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 136,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 138,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 140,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 142,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 144,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 146,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 148,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 150,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 152,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 154,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 156,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 158,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 160,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 162,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 164,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 166,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 168,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 170,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 172,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 174,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 176,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 178,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 180,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 182,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 184,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 186,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 188,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 190,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 192,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 194,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 196,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 198,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 200,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 202,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 204,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 206,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 208,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 210,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 212,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 214,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 216,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 218,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 220,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 222,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 224,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 226,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 228,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 230,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 232,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 234,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 236,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 238,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 240,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 242,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 244,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 246,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 248,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 250,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 252,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 254,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 256,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 258,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 260,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 262,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 264,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 266,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 268,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 270,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 272,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 274,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 276,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 278,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 280,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 282,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 284,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 286,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 288,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 290,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 292,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 294,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 296,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 298,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 300,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 302,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 304,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 306,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 308,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 310,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 312,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 314,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 316,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 318,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 320,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 322,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 324,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 326,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 328,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 330,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 332,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 334,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 336,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 338,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 340,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 342,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 344,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 346,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 348,
+     "len": 2,
+     "note": 52,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 350,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 352,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 354,
+     "len": 2,
+     "note": 64,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 356,
+     "len": 2,
+     "note": 60,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 358,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 360,
+     "len": 2,
+     "note": 54,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 362,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 364,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 366,
+     "len": 2,
+     "note": 66,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 368,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 370,
+     "len": 2,
+     "note": 57,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 372,
+     "len": 2,
+     "note": 55,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 374,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 376,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 378,
+     "len": 2,
+     "note": 67,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 380,
+     "len": 2,
+     "note": 62,
+     "inst": "bell",
+     "chord": null
+    },
+    {
+     "row": 382,
+     "len": 2,
+     "note": 59,
+     "inst": "bell",
+     "chord": null
+    }
+   ],
+   "inst": "bell",
+   "chord": null
+  },
+  {
+   "name": "Melody",
+   "notes": [
+    {
+     "row": 0,
+     "len": 4,
+     "note": 71,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 4,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 8,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 12,
+     "len": 8,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 20,
+     "len": 2,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 22,
+     "len": 2,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 24,
+     "len": 4,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 28,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 32,
+     "len": 4,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 36,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 40,
+     "len": 8,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 48,
+     "len": 4,
+     "note": 71,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 52,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 56,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 60,
+     "len": 8,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 68,
+     "len": 2,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 70,
+     "len": 2,
+     "note": 72,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 72,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 76,
+     "len": 4,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 80,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 84,
+     "len": 10,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 96,
+     "len": 4,
+     "note": 71,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 100,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 104,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 108,
+     "len": 8,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 116,
+     "len": 2,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 118,
+     "len": 2,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 120,
+     "len": 4,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 124,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 128,
+     "len": 4,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 132,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 136,
+     "len": 8,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 144,
+     "len": 4,
+     "note": 71,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 148,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 152,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 156,
+     "len": 8,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 164,
+     "len": 2,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 166,
+     "len": 2,
+     "note": 72,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 168,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 172,
+     "len": 4,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 176,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 180,
+     "len": 6,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 188,
+     "len": 2,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 190,
+     "len": 2,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 192,
+     "len": 6,
+     "note": 84,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 198,
+     "len": 2,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 200,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 204,
+     "len": 6,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 210,
+     "len": 2,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 212,
+     "len": 2,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 214,
+     "len": 2,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 216,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 220,
+     "len": 4,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 224,
+     "len": 4,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 228,
+     "len": 10,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 240,
+     "len": 6,
+     "note": 84,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 246,
+     "len": 2,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 248,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 252,
+     "len": 6,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 258,
+     "len": 2,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 260,
+     "len": 4,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 264,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 268,
+     "len": 4,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 272,
+     "len": 4,
+     "note": 86,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 276,
+     "len": 4,
+     "note": 84,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 280,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 284,
+     "len": 4,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 288,
+     "len": 4,
+     "note": 71,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 292,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 296,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 300,
+     "len": 8,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 308,
+     "len": 2,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 310,
+     "len": 2,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 312,
+     "len": 4,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 316,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 320,
+     "len": 4,
+     "note": 83,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 324,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 328,
+     "len": 8,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 336,
+     "len": 4,
+     "note": 71,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 340,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 344,
+     "len": 4,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 348,
+     "len": 8,
+     "note": 76,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 356,
+     "len": 2,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 358,
+     "len": 2,
+     "note": 72,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 360,
+     "len": 4,
+     "note": 74,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 364,
+     "len": 4,
+     "note": 78,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 368,
+     "len": 4,
+     "note": 81,
+     "inst": "lead_soft",
+     "chord": null
+    },
+    {
+     "row": 372,
+     "len": 12,
+     "note": 79,
+     "inst": "lead_soft",
+     "chord": null
+    }
+   ],
+   "inst": "lead_soft",
+   "chord": null
+  }
+ ],
+ "drums": {
+  "track": 0,
+  "hits": [
+   {
+    "row": 96,
+    "kind": "kick"
+   },
+   {
+    "row": 100,
+    "kind": "hat"
+   },
+   {
+    "row": 104,
+    "kind": "hat"
+   },
+   {
+    "row": 108,
+    "kind": "kick"
+   },
+   {
+    "row": 112,
+    "kind": "hat"
+   },
+   {
+    "row": 116,
+    "kind": "hat"
+   },
+   {
+    "row": 120,
+    "kind": "kick"
+   },
+   {
+    "row": 124,
+    "kind": "hat"
+   },
+   {
+    "row": 128,
+    "kind": "hat"
+   },
+   {
+    "row": 132,
+    "kind": "kick"
+   },
+   {
+    "row": 136,
+    "kind": "hat"
+   },
+   {
+    "row": 140,
+    "kind": "hat"
+   },
+   {
+    "row": 144,
+    "kind": "kick"
+   },
+   {
+    "row": 148,
+    "kind": "hat"
+   },
+   {
+    "row": 152,
+    "kind": "hat"
+   },
+   {
+    "row": 156,
+    "kind": "kick"
+   },
+   {
+    "row": 160,
+    "kind": "hat"
+   },
+   {
+    "row": 164,
+    "kind": "hat"
+   },
+   {
+    "row": 168,
+    "kind": "kick"
+   },
+   {
+    "row": 172,
+    "kind": "hat"
+   },
+   {
+    "row": 176,
+    "kind": "hat"
+   },
+   {
+    "row": 180,
+    "kind": "kick"
+   },
+   {
+    "row": 184,
+    "kind": "hat"
+   },
+   {
+    "row": 188,
+    "kind": "hat"
+   },
+   {
+    "row": 192,
+    "kind": "kick"
+   },
+   {
+    "row": 196,
+    "kind": "hat"
+   },
+   {
+    "row": 200,
+    "kind": "hat"
+   },
+   {
+    "row": 204,
+    "kind": "kick"
+   },
+   {
+    "row": 208,
+    "kind": "hat"
+   },
+   {
+    "row": 212,
+    "kind": "hat"
+   },
+   {
+    "row": 216,
+    "kind": "kick"
+   },
+   {
+    "row": 220,
+    "kind": "hat"
+   },
+   {
+    "row": 224,
+    "kind": "hat"
+   },
+   {
+    "row": 228,
+    "kind": "kick"
+   },
+   {
+    "row": 232,
+    "kind": "hat"
+   },
+   {
+    "row": 236,
+    "kind": "hat"
+   },
+   {
+    "row": 240,
+    "kind": "kick"
+   },
+   {
+    "row": 244,
+    "kind": "hat"
+   },
+   {
+    "row": 248,
+    "kind": "hat"
+   },
+   {
+    "row": 252,
+    "kind": "kick"
+   },
+   {
+    "row": 256,
+    "kind": "hat"
+   },
+   {
+    "row": 260,
+    "kind": "hat"
+   },
+   {
+    "row": 264,
+    "kind": "kick"
+   },
+   {
+    "row": 268,
+    "kind": "hat"
+   },
+   {
+    "row": 272,
+    "kind": "hat"
+   },
+   {
+    "row": 276,
+    "kind": "kick"
+   },
+   {
+    "row": 280,
+    "kind": "hat"
+   },
+   {
+    "row": 284,
+    "kind": "hat"
+   },
+   {
+    "row": 288,
+    "kind": "kick"
+   },
+   {
+    "row": 292,
+    "kind": "hat"
+   },
+   {
+    "row": 296,
+    "kind": "hat"
+   },
+   {
+    "row": 300,
+    "kind": "kick"
+   },
+   {
+    "row": 304,
+    "kind": "hat"
+   },
+   {
+    "row": 308,
+    "kind": "hat"
+   },
+   {
+    "row": 312,
+    "kind": "kick"
+   },
+   {
+    "row": 316,
+    "kind": "hat"
+   },
+   {
+    "row": 320,
+    "kind": "hat"
+   },
+   {
+    "row": 324,
+    "kind": "kick"
+   },
+   {
+    "row": 328,
+    "kind": "hat"
+   },
+   {
+    "row": 332,
+    "kind": "hat"
+   },
+   {
+    "row": 336,
+    "kind": "kick"
+   },
+   {
+    "row": 340,
+    "kind": "hat"
+   },
+   {
+    "row": 344,
+    "kind": "hat"
+   },
+   {
+    "row": 348,
+    "kind": "kick"
+   },
+   {
+    "row": 352,
+    "kind": "hat"
+   },
+   {
+    "row": 356,
+    "kind": "hat"
+   },
+   {
+    "row": 360,
+    "kind": "kick"
+   },
+   {
+    "row": 364,
+    "kind": "hat"
+   },
+   {
+    "row": 368,
+    "kind": "hat"
+   },
+   {
+    "row": 372,
+    "kind": "kick"
+   },
+   {
+    "row": 376,
+    "kind": "hat"
+   },
+   {
+    "row": 380,
+    "kind": "hat"
+   }
+  ]
+ },
+ "instruments": {
+  "bass_sub": {
+   "name": "Deep sub bass",
+   "group": "Bass",
+   "wave": "tri",
+   "adsr": [
+    0,
+    7,
+    12,
+    5
+   ],
+   "hard_restart": true
+  },
+  "bell": {
+   "name": "Bell",
+   "group": "Bells & plucks",
+   "wave": "tri",
+   "adsr": [
+    0,
+    10,
+    0,
+    9
+   ],
+   "hard_restart": true
+  },
+  "lead_soft": {
+   "name": "Soft whistle",
+   "group": "Lead",
+   "wave": "tri",
+   "adsr": [
+    3,
+    7,
+    11,
+    7
+   ],
+   "vibrato": [
+    10,
+    8,
+    5
+   ],
+   "hard_restart": true
+  },
+  "kick": {
+   "name": "Kick drum",
+   "group": "Drums & effects",
+   "wave": "pulse",
+   "adsr": [
+    0,
+    0,
+    15,
+    4
+   ],
+   "pw": 0.5,
+   "hard_restart": true,
+   "drum": true,
+   "transient": {
+    "frames": 4,
+    "wave": "pulse",
+    "freq": 15,
+    "slide": -3
+   }
+  },
+  "snare": {
+   "name": "Snare drum",
+   "group": "Drums & effects",
+   "wave": "noise",
+   "adsr": [
+    0,
+    0,
+    15,
+    5
+   ],
+   "pw": 0.5,
+   "hard_restart": true,
+   "drum": true,
+   "transient": {
+    "frames": 3,
+    "wave": "noise",
+    "freq": 64,
+    "slide": -6
+   }
+  },
+  "hat": {
+   "name": "Hi-hat",
+   "group": "Drums & effects",
+   "wave": "noise",
+   "adsr": [
+    0,
+    0,
+    12,
+    2
+   ],
+   "pw": 0.5,
+   "hard_restart": true,
+   "drum": true,
+   "transient": {
+    "frames": 1,
+    "wave": "noise",
+    "freq": 192,
+    "slide": 0
+   }
+  }
+ },
+ "filter": null,
+ "sfx_voice_free": false
+}

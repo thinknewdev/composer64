@@ -1,0 +1,56 @@
+# Builds the Windows and Linux downloads and runs the tests on the finished programs. A tag like v1.0.0 also adds them to its release.
+name: Build
+on:
+  push: { branches: [main], tags: ['v*'] }
+  pull_request:
+permissions: { contents: write }
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-2022, name: Composer64-Windows.zip }
+          - { os: ubuntu-22.04, name: Composer64-Linux-x64.tar.gz }
+          - { os: ubuntu-22.04-arm, name: Composer64-Linux-arm64.tar.gz }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    env: { PYTHON: python, PYTHONUTF8: '1' }
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: pip install pyinstaller==6.11.1
+      - run: python packaging/get_64tass.py
+      - name: Build
+        run: |
+          mkdir -p build; python packaging/make_ico.py build/icon.ico
+          if [ "$RUNNER_OS" = Windows ]; then export C64_ICON="$(cygpath -m "$PWD/build/icon.ico")"; fi
+          python -m PyInstaller --noconfirm --log-level WARN --distpath build/out --workpath build/work packaging/composer64.spec
+          mv build/out/composer64 "build/Composer 64"
+          if [ "$RUNNER_OS" = Windows ]; then (cd build && 7z a -bso0 "../dist/${{ matrix.name }}" "Composer 64"); echo "COMPOSER64_HELPER=$(cygpath -m "$PWD/build/Composer 64/Composer 64.exe")" >> "$GITHUB_ENV"
+          else tar -C build -czf "dist/${{ matrix.name }}" "Composer 64"; echo "COMPOSER64_HELPER=$PWD/build/Composer 64/composer64" >> "$GITHUB_ENV"; fi
+          echo "SHOTS=$PWD/build" >> "$GITHUB_ENV"
+      - name: Sound test
+        run: PATH="$PWD/bin:$PATH" node tests/sound_examples.mjs
+      - name: Helper test, on the finished program
+        run: python tests/window_server_test.py
+      - run: npm install --no-audit --no-fund
+        env: { PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1' }
+      - name: Get a browser (arm64 has no Chrome)
+        if: matrix.os == 'ubuntu-22.04-arm'
+        run: npx playwright install --with-deps chromium && echo "BROWSER_CHANNEL=chromium" >> "$GITHUB_ENV"
+      - name: Window tests, on the finished program
+        run: for t in e2e flow keys layout polish; do echo "== $t"; node tests/window_$t.mjs || { echo "try $t once more"; node tests/window_$t.mjs; }; done
+      - name: Its own window opens, and closing it stops it
+        if: matrix.os != 'ubuntu-22.04-arm'
+        run: python tests/window_app.py
+      - uses: actions/upload-artifact@v4
+        with: { name: '${{ matrix.name }}', path: 'dist/${{ matrix.name }}' }
+      - name: Add to the release
+        if: startsWith(github.ref, 'refs/tags/')
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release upload "$GITHUB_REF_NAME" "dist/${{ matrix.name }}" --clobber
