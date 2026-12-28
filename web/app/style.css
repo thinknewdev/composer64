@@ -145,7 +145,7 @@ summary { cursor: pointer; font: 600 13px var(--font); padding: 2px 0 8px; }
 .dtabs { display: flex; gap: 6px; margin-bottom: 10px; }
 .field { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
 .field > label { width: 150px; flex: none; }
-.field input[type=text], .field input[type=password], .field input[type=number] { flex: 1; }
+.field input[type=text], .field input[type=password], .field input[type=number] { flex: 1; min-width: 0; }
 .checks label { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
 table.keys { border-collapse: collapse; width: 100%; font-size: 13px; }
 table.keys td { padding: 4px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
