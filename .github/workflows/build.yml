@@ -18,10 +18,10 @@ jobs:
     env: { PYTHON: python, PYTHONUTF8: '1' }
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: '20' }
       - run: pip install pyinstaller==6.11.1
       - run: python packaging/get_64tass.py
@@ -44,9 +44,11 @@ jobs:
         if: matrix.os == 'ubuntu-22.04-arm'
         run: npx playwright install --with-deps chromium && echo "BROWSER_CHANNEL=chromium" >> "$GITHUB_ENV"
       - name: Window tests, on the finished program
-        run: for t in e2e flow keys layout polish; do echo "== $t"; node tests/window_$t.mjs || { echo "try $t once more"; node tests/window_$t.mjs; }; done
+        run: |
+          bad=""; for t in e2e flow keys layout polish; do echo "== $t"; node tests/window_$t.mjs || { echo "try $t once more"; node tests/window_$t.mjs || bad="$bad $t"; }; done
+          [ -z "$bad" ] || { echo "failed:$bad"; exit 1; }
       - name: Its own window opens, and closing it stops it
-        if: matrix.os != 'ubuntu-22.04-arm'
+        if: matrix.os != 'ubuntu-22.04-arm' && !cancelled()
         run: python tests/window_app.py
       - uses: actions/upload-artifact@v4
         with: { name: '${{ matrix.name }}', path: 'dist/${{ matrix.name }}' }

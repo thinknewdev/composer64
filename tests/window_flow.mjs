@@ -174,15 +174,14 @@ try {
   fake.mode = 'refuse'; await page.click('#btnC64'); await page.waitForSelector('#c64Send'); await page.click('#c64Send'); await page.waitForSelector('#c64Msg .err', { timeout: 20000 });
   check('refused file: shows the C64\'s reason', /refused the file.*PRG file not valid/.test(await page.textContent('#c64Msg')));
   check('the password is not shown anywhere on the page', !(await page.content()).includes('hunter2'));
-  check('the password is kept in a 0600 file', (fs.statSync(path.join(dir, 'Data', 'c64.json')).mode & 0o777) === 0o600);
+  if (process.platform !== 'win32') check('the password is kept in a 0600 file', (fs.statSync(path.join(dir, 'Data', 'c64.json')).mode & 0o777) === 0o600);
   await page.keyboard.press('Escape');
 
   console.log('two windows, one song');
   const srv2 = await startServer({ dir: dir + '-b' }); // different data dir...
   srv2.stop();
-  const dir2 = mkdtempSync(path.join(tmpdir(), 'c64flow2-')); fs.mkdirSync(path.join(dir2, 'Data'));
-  const proc2 = (await import('node:child_process')).spawn('/Library/Frameworks/Python.framework/Versions/3.12/bin/python3', [path.join(ROOT, 'server.py'), '--songs-dir', path.join(dir, 'Songs'), '--data-dir', path.join(dir2, 'Data')], { env: { ...process.env, COMPOSER64_NO_OPEN: '1' }, stdio: ['ignore', 'pipe', 'pipe'] });
-  const info2 = await new Promise(res => proc2.stdout.once('data', d => res(JSON.parse(d.toString().split('\n')[0]))));
+  const dir2 = dir + '-2'; fs.mkdirSync(path.join(dir2, 'Data'), { recursive: true });
+  const second = await startServer({ dir: dir2, songs: path.join(dir, 'Songs') }), info2 = second;
   const page2 = await browser.newPage({ viewport: { width: 1280, height: 800 } }); await page2.goto(info2.url); await page2.waitForFunction(() => window.c64 && window.c64.ready, null, { timeout: 15000 }); await sleep(700); await page2.click('text=Skip walkthrough');
   const s2 = await page2.evaluate(() => window.__c64.FI.F.name);
   await page2.click('#btnSongs'); await page2.click('.dtabs [data-t="mine"]'); await sleep(400); await page2.click('#songList .item[data-name="Flow Test"]'); await page2.click('#songOpen'); await sleep(600);
@@ -193,9 +192,9 @@ try {
   await page2.evaluate(() => { window.__c64.S.project.title = 'INTRUDER'; });
   const eff = await page2.evaluate(async () => { const t = document.querySelector('meta[name=c64-token]').content; const r = await fetch('/api/song/save', { method: 'POST', headers: { 'X-Token': t, 'Content-Type': 'application/json' }, body: JSON.stringify({ name: 'Flow Test', project: window.__c64.S.project }) }); return r.status; });
   check('and cannot write over it', eff === 423 && fs.readFileSync(path.join(dir, 'Songs', 'Flow Test.c64song'), 'utf8') === beforeFile);
-  proc2.kill('SIGTERM'); await page2.close(); rmSync(dir2, { recursive: true, force: true });
+  second.stop(); await page2.close();
 
   console.log('errors:', errors); check('no page errors', errors.length === 0, errors.join(' | '));
 } catch (e) { console.log('TEST CRASH', e.stack || e.message); check('test run completed', false, e.message); await page.screenshot({ path: path.join(SS, 'crash-flow.png') }).catch(() => {}); }
-finally { await browser.close(); srv.stop(); c64.close(); await sleep(400); rmSync(dir, { recursive: true, force: true }); rmSync(dir + '-b', { recursive: true, force: true }); }
+finally { await browser.close(); srv.stop(); c64.close(); await sleep(400); for (const d of [dir, dir + '-b', dir + '-2']) try { rmSync(d, { recursive: true, force: true }); } catch (e) {} }
 process.exit(summary() ? 1 : 0);

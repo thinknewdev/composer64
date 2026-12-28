@@ -15,7 +15,7 @@ export const SHOTS = process.env.SHOTS || tmpdir();
 export async function startServer(opts = {}) {
   const dir = opts.dir || mkdtempSync(path.join(tmpdir(), 'c64win-'));
   const infoFile = path.join(dir, 'info.json');
-  const args = [...(HELPER ? [] : [path.join(ROOT, 'server.py')]), '--parent-pid', String(process.pid), '--songs-dir', path.join(dir, 'Songs'), '--data-dir', path.join(dir, 'Data')];
+  const args = [...(HELPER ? [] : [path.join(ROOT, 'server.py')]), '--parent-pid', String(process.pid), '--songs-dir', opts.songs || path.join(dir, 'Songs'), '--data-dir', path.join(dir, 'Data')];
   const proc = spawn(HELPER || PY, args, { env: { ...process.env, COMPOSER64_NO_OPEN: '1', COMPOSER64_NO_GAMES: '1', COMPOSER64_TEST_INFO: infoFile, ...(opts.env || {}) }, stdio: ['ignore', 'pipe', 'pipe'] });
   const info = await new Promise((res, rej) => {
     proc.stdout.resume(); proc.stderr.resume();
